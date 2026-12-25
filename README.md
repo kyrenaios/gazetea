@@ -7,6 +7,13 @@ up yourself.
 It's a rewrite of [bulletty](https://github.com/CrociDB/bulletty) in Go, on
 [Bubble Tea](https://github.com/charmbracelet/bubbletea).
 
+![An article with a picture of a galaxy, beside the list of feeds](docs/article.webp)
+
+![The articles of a category, with unread ones marked](docs/list.webp)
+
+<sub>The Nord theme. Picture of NGC 4394: ESA/Hubble & NASA, E. Peng, D. Thilker
+and the MAUVE-HST Team.</sub>
+
 ## Install
 
 ```shell
